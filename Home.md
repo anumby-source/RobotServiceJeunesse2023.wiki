@@ -25,6 +25,10 @@ Pour électronique de commande [ici](https://www.flyrobo.in/blog/remote-controll
 
 ![image](https://user-images.githubusercontent.com/90700891/193418629-ac9e0daf-b3d5-40e9-8849-87d149a9da8d.png)
 
+Les moteurs sont reliés à un circuit de commande L298D
+
+![image](https://user-images.githubusercontent.com/90700891/193419104-ba2dc88b-b7e5-46e2-a937-6afae31e6b9d.png)
+
 Pour la visualisation
 
 ![image](https://user-images.githubusercontent.com/90700891/193419037-e7e37247-a3c7-4c8d-b536-3192e858842d.png)
