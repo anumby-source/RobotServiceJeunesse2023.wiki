@@ -29,7 +29,7 @@ Les moteurs sont reliés à un circuit de commande L298
 
 ![image](https://user-images.githubusercontent.com/90700891/193419104-ba2dc88b-b7e5-46e2-a937-6afae31e6b9d.png)
 
-Le circuit de commande L293D gère 2 moteurs en bi directionnel ou 4 en mono directionnel
+Le circuit de commande L293D gère 2 moteurs en bi directionnel ou 4 en mono directionnel [ici](https://www.ti.com/product/L293D)
 
 ![image](https://user-images.githubusercontent.com/90700891/193445089-61a1cd74-bb84-49ed-a60d-8b6d8057874e.png)
 
@@ -38,6 +38,9 @@ Pour la visualisation
 
 ![image](https://user-images.githubusercontent.com/90700891/193419037-e7e37247-a3c7-4c8d-b536-3192e858842d.png)
 
+Open source [ici](https://github.com/longpth/ESP32-CAM-ObjectDetection)
+
+![image](https://user-images.githubusercontent.com/90700891/193448212-30adba1c-21c6-4afa-8232-feb08113a084.png)
 
 
 
