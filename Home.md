@@ -29,7 +29,7 @@ Les moteurs sont reliés à un circuit de commande L298
 
 ![image](https://user-images.githubusercontent.com/90700891/193419104-ba2dc88b-b7e5-46e2-a937-6afae31e6b9d.png)
 
-Le circuit de commande L293D 
+Le circuit de commande L293D gère 2 moteurs en bi directionnel ou 4 en mono directionnel
 
 ![image](https://user-images.githubusercontent.com/90700891/193445089-61a1cd74-bb84-49ed-a60d-8b6d8057874e.png)
 
