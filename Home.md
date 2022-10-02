@@ -34,7 +34,7 @@ Le circuit de commande L293D gère 2 moteurs en bi directionnel ou 4 en mono dir
 ![image](https://user-images.githubusercontent.com/90700891/193445089-61a1cd74-bb84-49ed-a60d-8b6d8057874e.png)
 
 
-Pour la visualisation
+la visualisation de la sortie vidéo est sur PC ou smartphone avec un navigateur 
 
 ![image](https://user-images.githubusercontent.com/90700891/193419037-e7e37247-a3c7-4c8d-b536-3192e858842d.png)
 
