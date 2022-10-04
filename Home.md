@@ -5,6 +5,7 @@ Welcome to the RobotServiceJeunesse2023 wiki!
 Sommaire:
 
 1. [Kit de montage 2023](#kit)
+1. [Electronique-de-commande](https://github.com/anumby-source/RobotServiceJeunesse2023/wiki/%C3%A9lectronique-de-commande)
 1. [Projet Anumby](https://github.com/anumby-source/developpement-voiture/wiki#developpement-voiture)
 1. [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
 1. [Développement Python sur K210](https://github.com/anumby-source/developpement-voiture/wiki/d%C3%A9veloppement-IA-en-python)
