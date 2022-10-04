@@ -4,7 +4,7 @@ essai de la fonction motorisation seule avec un pont en H du commerce L9110
 
 ![image](https://user-images.githubusercontent.com/90700891/193750407-729c8d7c-6ae4-4856-b8fd-47e33ec5174e.png)
 
-Les roues tournent en avant puis en arrière à vitesse réduite 
+Les roues tournent en avant puis en arrière à tour de role à vitesse réduite 
 
 ![image](https://user-images.githubusercontent.com/90700891/193762504-8f6aed67-665f-4a8e-aaa2-f5569b32144d.png)
 
