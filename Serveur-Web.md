@@ -16,7 +16,7 @@ Amusez vous à faire une commande à 4 boutons
 
 ![image](https://user-images.githubusercontent.com/90700891/194748161-1cefc6f6-1e8f-4ed8-8e3b-53dfd193ed74.png)
 
-code disponible [ici](https://github.com/anumby-source/RobotServiceJeunesse2023/blob/main/boot.py)
+code disponible [ici](https://github.com/arnaudrco/CROUS-micro-python/blob/main/boot.py)
 
 # serveur connecté à une box
 
@@ -28,3 +28,4 @@ station = network.WLAN(network.STA_IF)
 station.active(True)
 station.connect(ssid, password)
 
+Allez plus loin avec [CROUS micropython](https://github.com/arnaudrco/CROUS-micro-python/wiki)
