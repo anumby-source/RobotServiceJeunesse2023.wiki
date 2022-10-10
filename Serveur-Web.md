@@ -20,12 +20,12 @@ code disponible [ici](https://github.com/arnaudrco/CROUS-micro-python/blob/main/
 
 # serveur connecté à une box
 
-Vous êtes près d'une box ou d'une connexion wifi connue dont vous avez le mot de passe ? amusez vous à enregistrer votre objet connecté 
+Vous êtes près d'une box ou d'une connexion wifi connue dont vous avez le mot de passe ? amusez vous à enregistrer votre objet connecté comme une station (STA_IF) 
 
-ssid = 'REPLACE_WITH_YOUR_SSID'
-password = 'REPLACE_WITH_YOUR_PASSWORD'
-station = network.WLAN(network.STA_IF)
-station.active(True)
-station.connect(ssid, password)
+    ssid = 'REPLACE_WITH_YOUR_SSID'
+    password = 'REPLACE_WITH_YOUR_PASSWORD'
+    station = network.WLAN(network.STA_IF)
+    station.active(True)
+    station.connect(ssid, password)
 
 Allez plus loin avec [CROUS micropython](https://github.com/arnaudrco/CROUS-micro-python/wiki)
