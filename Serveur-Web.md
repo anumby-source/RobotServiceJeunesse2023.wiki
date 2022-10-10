@@ -17,3 +17,14 @@ Amusez vous à faire une commande à 4 boutons
 ![image](https://user-images.githubusercontent.com/90700891/194748161-1cefc6f6-1e8f-4ed8-8e3b-53dfd193ed74.png)
 
 code disponible [ici](https://github.com/anumby-source/RobotServiceJeunesse2023/blob/main/boot.py)
+
+# serveur connecté à une box
+
+Vous êtes près d'une box ou d'une connexion wifi connue dont vous avez le mot de passe ? amusez vous à enregistrer votre objet connecté 
+
+ssid = 'REPLACE_WITH_YOUR_SSID'
+password = 'REPLACE_WITH_YOUR_PASSWORD'
+station = network.WLAN(network.STA_IF)
+station.active(True)
+station.connect(ssid, password)
+
