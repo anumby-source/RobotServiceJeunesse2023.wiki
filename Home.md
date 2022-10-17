@@ -36,7 +36,7 @@ Le circuit de commande L293D gère 2 moteurs en bi directionnel ou 4 en mono dir
 
 ![image](https://user-images.githubusercontent.com/90700891/193445089-61a1cd74-bb84-49ed-a60d-8b6d8057874e.png)
 
-La camera est installée sur le support https://tech-fr.netlify.app/articles/fr523174/index.html
+Dans cet exemple, la camera est installée sur un support cardan https://tech-fr.netlify.app/articles/fr523174/index.html
 
 ![image](https://user-images.githubusercontent.com/90700891/196150957-eb4dcbbb-5007-4d33-89ef-3764586ba48f.png)
 
