@@ -1,3 +1,15 @@
+8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
+
+Sommaire:
+1. [Proto 204](https://github.com/arnaudrco/exemples/wiki/Proto-204)
+1. [Télécommandes diverses](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande)
+1. [Télécommandes IR](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR)
+1. [Exemples](#Exemples)
+
+
+
+
+
 Test de l'électronique de commande
 
 essai de la fonction motorisation seule avec un pont en H du commerce L9110
@@ -12,11 +24,9 @@ vidéo [ici](https://github.com/anumby-source/RobotServiceJeunesse2023/blob/main
 
 code [ici](https://github.com/anumby-source/RobotServiceJeunesse2023/blob/main/test-l9110/test-l9110.ino)
 
-Amusez vous à réaliser une voiture télécommandée par IR [ici](https://github.com/anumby-source/RobotServiceJeunesse2023/blob/main/test-l9110/board-IR-servo/board-IR-servo.ino)en reliant une diode réceptrice IT à 20 centimes ou de récupération sur les broches 3.3 V, D7 et D6 sur la plaquette sans aucune soudure ( "breadbord" ) 
+Amusez vous à réaliser une voiture télécommandée par IR [ici](https://github.com/anumby-source/RobotServiceJeunesse2023/blob/main/test-l9110/board-IR-servo/board-IR-servo.ino)en reliant une diode réceptrice IT à 20 centimes ou de récupération sur les broches 3.3 V, D6 et D8 sur la plaquette sans aucune soudure ( "breadbord" ). Amusez vous à ajouter une télécommande de récupération et vous pouvez même brancher un servomoteur sur D8, 0V et 5 V qui sera actionné par la télécommande voir sur https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR
 
 ![image](https://user-images.githubusercontent.com/90700891/222950986-3b03ae5c-5f3d-4391-8cb1-619f3695bbcf.png)
-
-
 
 
 Amusez vous à faire un Serveur Web pour commander votre voiture 
