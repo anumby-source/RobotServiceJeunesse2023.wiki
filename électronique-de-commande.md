@@ -35,7 +35,7 @@ Amusez vous avec votre pont en H à faire des convertisseurs de tension [ici](ht
 
 # voiture télécommandée par IR
 
-Amusez vous à réaliser une voiture télécommandée par IR [ici](https://github.com/anumby-source/RobotServiceJeunesse2023/blob/main/test-l9110/board-IR-servo/board-IR-servo.ino) en reliant une diode réceptrice IT à 20 centimes ou de récupération sur les broches 3.3 V, D6 et D8 sur la plaquette sans aucune soudure ( "breadbord" ). Amusez vous à ajouter une télécommande de récupération et vous pouvez même brancher un servomoteur sur D8, 0V et 5 V qui sera actionné par la télécommande voir [ici]( https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR)
+Amusez vous à réaliser une voiture télécommandée par IR [ici](https://github.com/anumby-source/RobotServiceJeunesse2023/blob/main/test-l9110/board-IR-servo/board-IR-servo.ino) en reliant une diode réceptrice à 20 centimes ou de récupération sur les broches 3.3 V, D6 et D8 sur la plaquette sans aucune soudure ( "breadbord" ). Amusez vous à ajouter une télécommande de récupération et vous pouvez même brancher un servomoteur sur D8, 0V et 5 V qui sera actionné par la télécommande voir [ici]( https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR)
 
 ![image](https://user-images.githubusercontent.com/90700891/222950986-3b03ae5c-5f3d-4391-8cb1-619f3695bbcf.png)
 
