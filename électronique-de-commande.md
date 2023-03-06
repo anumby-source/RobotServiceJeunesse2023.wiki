@@ -12,9 +12,13 @@ Test de l'électronique de commande avec un petit robot économique avec un lect
 
 En branchant une prise USB sur le module esp, le lecteur fournit le code hexadécimal de la commande envoyée par n'importe quelle télécommande ; si le code de la télécommande est enregistrée, le robot actionne les moteurs ou un servo moteur !
 
-# pont en H
+# Commande du moteur
 
-essai de la fonction motorisation seule avec un pont en H du commerce L9110
+Le moteur doit tourner dans un sens ou l'autre en inversant les polarités avec un pont en H 
+
+![image](https://user-images.githubusercontent.com/90700891/223055358-62f2739c-943d-4063-851b-ec3f4bc5370b.png)
+
+essai de la fonction motorisation seule avec un pont en H économique du commerce L9110
 
 ![image](https://user-images.githubusercontent.com/90700891/193750407-729c8d7c-6ae4-4856-b8fd-47e33ec5174e.png)
 
