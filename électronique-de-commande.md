@@ -4,7 +4,6 @@ Sommaire:
 1. [Proto 204](https://github.com/arnaudrco/exemples/wiki/Proto-204)
 1. [Télécommandes diverses](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande)
 1. [Télécommandes IR](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR)
-1. [Robot IR](https://github.com/anumby-source/RobotServiceJeunesse2023/wiki/%C3%A9lectronique-de-commande)
 1. [Convertisseur-de-tension](https://github.com/arnaudrco/exemples/wiki/Convertisseur-de-tension-:-doubleur-tripleur-et-buck)
 
 Test de l'électronique de commande avec un petit robot économique avec un lecteur de télécommande IR recyclée
