@@ -7,12 +7,6 @@ Sommaire:
 1. [Robot IR](https://github.com/anumby-source/RobotServiceJeunesse2023/wiki/%C3%A9lectronique-de-commande#voiture-t%C3%A9l%C3%A9command%C3%A9e-par-ir)
 1. [Convertisseur-de-tension](https://github.com/arnaudrco/exemples/wiki/Convertisseur-de-tension-:-doubleur-tripleur-et-buck)
 
-Test de l'électronique de commande avec un petit robot économique avec un lecteur de télécommande IR recyclée
-
-![image](https://user-images.githubusercontent.com/90700891/223051955-5c2647b9-89b8-4458-b907-fd23372ccdc6.png)
-
-En branchant une prise USB sur le module esp, le lecteur fournit le code hexadécimal de la commande envoyée par n'importe quelle télécommande ; si le code de la télécommande est enregistrée, le robot actionne les moteurs ou un servo moteur !
-
 # Commande du moteur
 
 Le moteur doit tourner dans un sens ou l'autre en inversant les polarités avec un pont en H 
@@ -38,6 +32,12 @@ Amusez vous avec votre pont en H à faire des convertisseurs de tension [ici](ht
 Amusez vous à réaliser une voiture télécommandée par IR [ici](https://github.com/anumby-source/RobotServiceJeunesse2023/blob/main/test-l9110/board-IR-servo/board-IR-servo.ino) en reliant une diode réceptrice à 20 centimes ou de récupération sur les broches 3.3 V, D6 et D8 sur la plaquette sans aucune soudure ( "breadbord" ). Amusez vous à ajouter une télécommande de récupération et vous pouvez même brancher un servomoteur sur D8, 0V et 5 V qui sera actionné par la télécommande voir [ici]( https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR)
 
 ![image](https://user-images.githubusercontent.com/90700891/222950986-3b03ae5c-5f3d-4391-8cb1-619f3695bbcf.png)
+
+Test de l'électronique de commande avec un petit robot économique avec un lecteur de télécommande IR recyclée
+
+![image](https://user-images.githubusercontent.com/90700891/223051955-5c2647b9-89b8-4458-b907-fd23372ccdc6.png)
+
+En branchant une prise USB sur le module esp, le lecteur fournit le code hexadécimal de la commande envoyée par n'importe quelle télécommande ; si le code de la télécommande est enregistrée, le robot actionne les moteurs ou un servo moteur !
 
 # voiture télécommandée par wifi
 
