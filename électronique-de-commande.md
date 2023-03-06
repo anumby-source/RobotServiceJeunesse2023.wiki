@@ -5,6 +5,7 @@ Sommaire:
 1. [Télécommandes diverses](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande)
 1. [Télécommandes IR](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR)
 1. [Robot IR](https://github.com/anumby-source/RobotServiceJeunesse2023/wiki/%C3%A9lectronique-de-commande)
+1. [Convertisseur-de-tension](https://github.com/arnaudrco/exemples/wiki/Convertisseur-de-tension-:-doubleur-tripleur-et-buck)
 
 Test de l'électronique de commande avec un petit robot économique avec un lecteur de télécommande IR recyclée
 
@@ -29,6 +30,8 @@ Les roues tournent en avant puis en arrière à tour de role à vitesse réduite
 vidéo [ici](https://github.com/anumby-source/RobotServiceJeunesse2023/blob/main/README.md)
 
 code [ici](https://github.com/anumby-source/RobotServiceJeunesse2023/blob/main/test-l9110/test-l9110.ino)
+
+Amusez vous avec votre pont en H à faire des convertisseurs de tension [ici](https://github.com/arnaudrco/exemples/wiki/Convertisseur-de-tension-:-doubleur-tripleur-et-buck)
 
 # voiture télécommandée par IR
 
