@@ -4,12 +4,13 @@ Sommaire:
 1. [Proto 204](https://github.com/arnaudrco/exemples/wiki/Proto-204)
 1. [Télécommandes diverses](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande)
 1. [Télécommandes IR](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR)
-1. [Exemples](#Exemples)
-
+1. [Robot IR](https://github.com/anumby-source/RobotServiceJeunesse2023/wiki/%C3%A9lectronique-de-commande)
 
 Test de l'électronique de commande avec un petit robot économique avec un lecteur de télécommande IR recyclée
 
 ![image](https://user-images.githubusercontent.com/90700891/223051955-5c2647b9-89b8-4458-b907-fd23372ccdc6.png)
+
+En branchant une prise USB sur le module esp, le lecteur fournit le code hexadécimal de la commande envoyée par n'importe quelle télécommande ; si le code de la télécommande est enregistrée, le robot actionne les moteurs ou un servo moteur !
 
 # pont en H
 
