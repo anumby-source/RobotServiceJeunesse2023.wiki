@@ -7,10 +7,11 @@ Sommaire:
 1. [Exemples](#Exemples)
 
 
+Test de l'électronique de commande avec un petit robot économique avec un lecteur de télécommande IR recyclée
 
+![image](https://user-images.githubusercontent.com/90700891/223051955-5c2647b9-89b8-4458-b907-fd23372ccdc6.png)
 
-
-Test de l'électronique de commande
+# pont en H
 
 essai de la fonction motorisation seule avec un pont en H du commerce L9110
 
