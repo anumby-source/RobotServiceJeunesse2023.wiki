@@ -6,6 +6,7 @@ Sommaire:
 
 1. [Kit de montage 2023](#kit)
 1. [Electronique-de-commande IR](https://github.com/anumby-source/RobotServiceJeunesse2023/wiki/%C3%A9lectronique-de-commande)
+1. [Commande vocale](https://github.com/anumby-source/developpement-voiture/wiki/Robot-%C3%A0-commande-vocale-Mirza)
 1. [Cas d'utilisation pour le développement logiciel](https://github.com/anumby-source/developpement-voiture/wiki/D%C3%A9veloppement-logiciel)
 1. [Serveur Web en micropython](https://github.com/anumby-source/RobotServiceJeunesse2023/wiki/Serveur-Web)
 1. [Tableau de correspondance GPIO](https://github.com/anumby-source/RobotServiceJeunesse2023/wiki/Tableau-de-correspondance-GPIO-pour-esp-NodeMCU)
