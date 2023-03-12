@@ -53,7 +53,7 @@ Présentation de Chris sur l'apprentissage neuronal
 
 https://github.com/anumby-source/RobotServiceJeunesse2023/blob/main/Pr%C3%A9senations/Apprentissage%20neuronal.pdf
 
-[Proto 204](https://github.com/arnaudrco/exemples/wiki/Proto-204)
+Ateliers [Proto 204](https://github.com/arnaudrco/exemples/wiki/Proto-204)
 
 
 
