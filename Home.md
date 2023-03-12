@@ -49,5 +49,13 @@ Open source [ici](https://github.com/longpth/ESP32-CAM-ObjectDetection)
 
 ![image](https://user-images.githubusercontent.com/90700891/193448212-30adba1c-21c6-4afa-8232-feb08113a084.png)
 
+Présentation de Chris sur l'apprentissage neuronal
+
+https://github.com/anumby-source/RobotServiceJeunesse2023/blob/main/Pr%C3%A9senations/Apprentissage%20neuronal.pdf
+
+[Proto 204](https://github.com/arnaudrco/exemples/wiki/Proto-204)
+
+
+
 
 
