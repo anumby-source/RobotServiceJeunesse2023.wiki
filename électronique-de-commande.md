@@ -6,6 +6,7 @@ Sommaire:
 1. [Télécommandes IR](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR)
 1. [Robot IR](https://github.com/anumby-source/RobotServiceJeunesse2023/wiki/%C3%A9lectronique-de-commande#voiture-t%C3%A9l%C3%A9command%C3%A9e-par-ir)
 1. [Convertisseur-de-tension](https://github.com/arnaudrco/exemples/wiki/Convertisseur-de-tension-:-doubleur-tripleur-et-buck)
+1. [Développement-IA-en-python](https://github.com/anumby-source/developpement-voiture/wiki/d%C3%A9veloppement-IA-en-python)
 
 # Commande du moteur
 
